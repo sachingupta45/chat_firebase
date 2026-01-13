@@ -93,6 +93,7 @@ export const updateUserProfile = async (uid, updates) => {
 
 
 
+
 /**
  * Get all registered users from Supabase only (for AllUsersPage)
  * Shows all users regardless of presence data
